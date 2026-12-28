@@ -1,0 +1,13 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "https://combines-brick-detailed-returning.trycloudflare.com/form/ddc2addd-1655-448d-ad71-43583eea2677"
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://combines-brick-detailed-returning.trycloudflare.com/:path*"
+    }
+  ]
+}
